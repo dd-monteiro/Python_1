@@ -1,25 +1,27 @@
+#!/usr/bin/env python3
+
 class Plant:
-    def __init__(self, name: str, hight: float, days: int) -> None:
+    def __init__(self, name: str, height: float, age_days: int) -> None:
         self.name = name
-        self.height = hight
-        self.days = days
-        self.growth = float(0)
+        self.height = height
+        self.age_days = age_days
         print("Created: ", end="")
         self.show()
 
     def show(self) -> None:
-        print(f"{self.name}: {round(self.height, 2)}cm, {self.days} days old")
+        print(f"{self.name}: {round(self.height, 1)}cm, "
+              f"{self.age_days} days old")
 
-    def grow(self) -> None:
-        self.height += 0.8
-        self.growth += 0.8
+    def grow(self, growth: float) -> None:
+        self.height += growth
 
     def age(self) -> None:
-        self.days += 1
+        self.age_days += 1
 
 
 if __name__ == "__main__":
     print("=== Plant Factory Output ===")
+    growth = 0.8
     rose = Plant("Rose", 25.0, 30)
     oak = Plant("Oak", 200.0, 365)
     cactus = Plant("Cactus", 5.0, 90)
