@@ -12,7 +12,7 @@ class Plant:
         print(f"{self.name}: {round(self._height, 1)}cm, {self._age} days old")
 
     def set_height(self, growth: float) -> None:
-        if growth > 0:
+        if growth >= 0:
             self._height += growth
             print(f"Height updated: {round(self._height)}cm")
         else:
@@ -23,7 +23,7 @@ class Plant:
         return self._height
 
     def set_age(self, age) -> None:
-        if age > 0:
+        if age >= 0:
             self._age += age
             print(f"Age updated: {self._age} days")
         else:
