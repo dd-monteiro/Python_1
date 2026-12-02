@@ -21,7 +21,6 @@ class Plant:
 
 if __name__ == "__main__":
     print("=== Plant Factory Output ===")
-    growth = 0.8
     rose = Plant("Rose", 25.0, 30)
     oak = Plant("Oak", 200.0, 365)
     cactus = Plant("Cactus", 5.0, 90)
